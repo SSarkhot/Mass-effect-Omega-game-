@@ -1,0 +1,9 @@
+local/
+*.pcc
+*.tfc
+*.afc
+*.bik
+*.exe
+*.dll
+*.7z
+*.m3m

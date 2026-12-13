@@ -1,0 +1,23 @@
+{
+  "hub": {
+    "quartermaster": "Equipment and recovered supplies",
+    "analyst": "Route reports and signal activity",
+    "pilot": "Deploy to dock"
+  },
+  "entry": "dock",
+  "capacity": 3,
+  "turns": 10,
+  "contacts": {
+    "swarm": "SFXPawn_Husk.pcc",
+    "patrol": "SFXPawn_Cannibal.pcc",
+    "guard": "SFXPawn_Marauder.pcc"
+  },
+  "rooms": {
+    "dock": {"links":["ward","duct"],"cue":"The shuttle light disappears behind the blast doors."},
+    "ward": {"links":["dock","relay"],"loot":"medkit","contact":"swarm","cue":"Every bed is empty. One monitor still has a pulse."},
+    "duct": {"links":["dock","relay"],"loot":"cell","cue":"Something repeats your footsteps one beat late."},
+    "relay": {"links":["ward","duct","vault","lift"],"contact":"patrol","cue":"A distress call plays back in your own voice."},
+    "vault": {"links":["relay"],"loot":"black-box","contact":"guard","cue":"The recorder is still warm."},
+    "lift": {"links":["relay"],"exit":true,"cue":"The doors open onto a lit shuttle bay."}
+  }
+}

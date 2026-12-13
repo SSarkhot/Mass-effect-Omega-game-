@@ -1,0 +1,6 @@
+{
+  "name": "le3-survival",
+  "private": true,
+  "type": "module",
+  "scripts": {"start":"node play.js","test":"node --test","preflight":"node check.js"}
+}
